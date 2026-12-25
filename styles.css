@@ -152,16 +152,15 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   min-width: 0;
   width: 100%;
   border: 0;
-  background: var(--forest);
+  background: #4f754b;
   color: white;
   cursor: pointer;
 }
 .challenge-button:hover { background: var(--ink); }
 .challenge-button:disabled {
-  background: #aeb6af;
-  color: #f3f5f1;
+  background: #a7bc9d;
+  color: var(--ink);
   cursor: not-allowed;
-  opacity: .75;
 }
 .challenge-form .form-status {
   margin: 8px 0 0;
