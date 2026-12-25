@@ -2,6 +2,7 @@ import nodemailer from "nodemailer";
 
 const ownerEmail = "lavita.e.bella.alina@gmail.com";
 const allowedSubjects = new Set([
+  "Йога-челлендж 1–15 января 2027",
   "Практика — Тазовое дно",
   "Практика — Здоровая спина",
   "Практика — Йога для беременных",

@@ -82,6 +82,19 @@
           <a class="button" href="contact.html">Записаться на консультацию <span>↗</span></a>
           <a class="text-link" href="practices.html">Посмотреть практики</a>
         </div>
+        <form id="challenge-form" class="challenge-form" action="/api/leads" method="post">
+          <p class="challenge-kicker">Йога-челлендж</p>
+          <h2>С 1 по 15 января 2027</h2>
+          <input type="hidden" name="subject" value="Йога-челлендж 1–15 января 2027">
+          <div class="challenge-fields">
+            <label>Имя<input type="text" name="name" autocomplete="name" maxlength="80" required placeholder="Имя"></label>
+            <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required placeholder="Email"></label>
+          </div>
+          <label class="consent"><input type="checkbox" name="consent" required><span>Согласен(на) на обработку персональных данных. <a href="privacy.html">Подробнее</a>.</span></label>
+          <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button challenge-button" type="submit" disabled>Участвовать <span>↗</span></button>
+          <p id="challenge-form-status" class="form-status" role="status"></p>
+        </form>
       </div>
       <div class="hero-image">
         <img src="assets/hero.png" alt="Алина Мануйлова">

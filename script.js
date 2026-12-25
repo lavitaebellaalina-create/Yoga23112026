@@ -47,8 +47,7 @@ if (footer) {
   `;
 }
 
-const leadForm = document.querySelector("#lead-form");
-if (leadForm) {
+document.querySelectorAll("#lead-form, #challenge-form").forEach((leadForm) => {
   const consent = leadForm.elements.consent;
   const submitButton = leadForm.querySelector('button[type="submit"]');
   const subjectPicker = leadForm.querySelector(".subject-picker");
@@ -57,7 +56,7 @@ if (leadForm) {
   const subjectInput = leadForm.elements.subject;
 
   const updateSubmitState = () => {
-    submitButton.disabled = !consent.checked || !subjectInput.value;
+    submitButton.disabled = !consent.checked || (subjectInput && !subjectInput.value);
   };
 
   if (subjectPicker && subjectMenu) {
@@ -106,7 +105,7 @@ if (leadForm) {
 
   leadForm.addEventListener("submit", async (event) => {
     event.preventDefault();
-    const status = document.querySelector("#form-status");
+    const status = leadForm.querySelector(".form-status");
     const submit = leadForm.querySelector('button[type="submit"]');
     submit.disabled = true;
     submit.textContent = "Отправляем...";
@@ -119,7 +118,7 @@ if (leadForm) {
           email: leadForm.elements.email.value,
           subject: leadForm.elements.subject ? leadForm.elements.subject.value : "",
           consent: leadForm.elements.consent.checked,
-          website: leadForm.elements.website.value
+          website: leadForm.elements.website ? leadForm.elements.website.value : ""
         })
       });
       const result = await response.json();
@@ -131,7 +130,9 @@ if (leadForm) {
     } catch (error) {
       status.textContent = error.message;
       submit.disabled = false;
-      submit.innerHTML = isEnglish ? 'Send enquiry <span>↗</span>' : 'Отправить заявку <span>↗</span>';
+      submit.innerHTML = leadForm.id === "challenge-form"
+        ? 'Участвовать <span>↗</span>'
+        : (isEnglish ? 'Send enquiry <span>↗</span>' : 'Отправить заявку <span>↗</span>');
     }
   });
-}
+});
