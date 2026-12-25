@@ -3,6 +3,7 @@ import nodemailer from "nodemailer";
 const ownerEmail = "lavita.e.bella.alina@gmail.com";
 const allowedSubjects = new Set([
   "Йога-челлендж 1–15 января 2027",
+  "Йога-челлендж для спины, шеи и плеч — 1–15 января 2027",
   "Практика — Тазовое дно",
   "Практика — Здоровая спина",
   "Практика — Йога для беременных",
@@ -17,7 +18,8 @@ const allowedSubjects = new Set([
   "Online yoga club",
   "Retreat enquiry",
   "Gift certificate",
-  "Yoga challenge — January 1–15, 2027"
+  "Yoga challenge — January 1–15, 2027",
+  "Yoga challenge for back, neck and shoulders — January 1–15, 2027"
 ]);
 const requests = new Map();
 
