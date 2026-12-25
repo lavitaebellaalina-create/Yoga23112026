@@ -16,7 +16,8 @@ const allowedSubjects = new Set([
   "Practice — Yoga in Larnaca",
   "Online yoga club",
   "Retreat enquiry",
-  "Gift certificate"
+  "Gift certificate",
+  "Yoga challenge — January 1–15, 2027"
 ]);
 const requests = new Map();
 

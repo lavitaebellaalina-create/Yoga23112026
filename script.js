@@ -108,7 +108,7 @@ document.querySelectorAll("#lead-form, #challenge-form").forEach((leadForm) => {
     const status = leadForm.querySelector(".form-status");
     const submit = leadForm.querySelector('button[type="submit"]');
     submit.disabled = true;
-    submit.textContent = "Отправляем...";
+    submit.textContent = isEnglish ? "Sending..." : "Отправляем...";
     try {
       const response = await fetch(leadForm.action, {
         method: "POST",
@@ -126,12 +126,12 @@ document.querySelectorAll("#lead-form, #challenge-form").forEach((leadForm) => {
       leadForm.reset();
       submit.disabled = true;
       status.textContent = isEnglish ? "Thank you, your enquiry has been received." : "Спасибо, ваша заявка принята.";
-      submit.textContent = "Получено";
+      submit.textContent = isEnglish ? "Registered" : "Получено";
     } catch (error) {
       status.textContent = error.message;
       submit.disabled = false;
       submit.innerHTML = leadForm.id === "challenge-form"
-        ? 'Участвовать <span>↗</span>'
+        ? (isEnglish ? 'Participate <span>↗</span>' : 'Участвовать <span>↗</span>')
         : (isEnglish ? 'Send enquiry <span>↗</span>' : 'Отправить заявку <span>↗</span>');
     }
   });

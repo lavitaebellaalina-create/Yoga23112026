@@ -38,6 +38,19 @@
         <p class="hero-lead">Personal yoga for restoring energy, strengthening health and developing a caring relationship with your body.</p>
         <div class="trust-row"><span>10+ years of practice</span><span>400 hours of training</span><span>Online and Cyprus</span></div>
         <div class="hero-actions"><a class="button" href="contact.html">Book a consultation <span>↗</span></a><a class="text-link" href="practices.html">Explore practices</a></div>
+        <form id="challenge-form" class="challenge-form" action="/api/leads" method="post">
+          <p class="challenge-kicker">Yoga Challenge</p>
+          <h2>January 1–15, 2027</h2>
+          <input type="hidden" name="subject" value="Yoga challenge — January 1–15, 2027">
+          <div class="challenge-fields">
+            <label>Name<input type="text" name="name" autocomplete="name" maxlength="80" required placeholder="Name"></label>
+            <label>Email<input type="email" name="email" autocomplete="email" maxlength="254" required placeholder="Email"></label>
+          </div>
+          <label class="consent"><input type="checkbox" name="consent" required><span>I agree to the processing of my personal data. <a href="privacy.html">Details</a>.</span></label>
+          <input class="honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="button challenge-button" type="submit" disabled>Participate <span>↗</span></button>
+          <p id="challenge-form-status" class="form-status" role="status"></p>
+        </form>
       </div>
       <div class="hero-image"><img src="../assets/hero.png" alt="Alina Manuilova"><span class="image-note">Practice mindfully</span></div>
     </section>
