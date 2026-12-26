@@ -349,8 +349,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   overflow: hidden;
   padding: 0 4.5vw;
 }
-.retreat-gallery img { height: 100%; object-fit: cover; border-radius: 18px; }
-.retreat-gallery:not(.retreat-gallery-extra) img { object-fit: contain; }
+.retreat-gallery img { height: 100%; object-fit: contain; border-radius: 18px; }
 .retreat-gallery img:first-child { border-right: 0; }
 .retreat-gallery img:last-child { object-position: center 45%; }
 .retreat-content { padding: 70px 4.5vw 58px; }
@@ -373,7 +372,6 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
 .retreat-schedule p { color: #d1d8d2; line-height: 1.55; }
 .retreat-experiences { margin: 24px 0 38px; }
 .retreat-experiences ul, .retreat-booking ul { padding-left: 18px; line-height: 1.65; }
-.retreat-gallery-extra { grid-template-columns: repeat(3, 1fr); height: 420px; padding: 0; margin: 38px 0; }
 .retreat-booking { margin: 38px 0; }
 .retreat-booking h4 { font-family: "Marcellus", serif; font-size: 20px; }
 .booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
@@ -825,8 +823,6 @@ footer > div > a { border-bottom: 1px solid var(--ink); padding-bottom: 5px; }
   .course-details { margin: 0 5vw 55px; }
   .course-detail-grid { grid-template-columns: 1fr; gap: 24px; }
   .retreat-schedule { grid-template-columns: 1fr; }
-  .retreat-gallery-extra { grid-template-columns: 1fr; height: auto; }
-  .retreat-gallery-extra img { height: 320px; }
   .booking-grid { grid-template-columns: 1fr; }
   .retreat-hotel-gallery { grid-template-columns: 1fr; }
   .retreat-hotel-gallery img { height: 300px; }
