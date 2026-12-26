@@ -350,6 +350,7 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   padding: 0 4.5vw;
 }
 .retreat-gallery img { height: 100%; object-fit: cover; border-radius: 18px; }
+.retreat-gallery:not(.retreat-gallery-extra) img { object-fit: contain; }
 .retreat-gallery img:first-child { border-right: 0; }
 .retreat-gallery img:last-child { object-position: center 45%; }
 .retreat-content { padding: 70px 4.5vw 58px; }
