@@ -41,7 +41,7 @@ if (footer) {
       <p class="footer-title">${isEnglish ? "Start your practice" : "Начнём практику?"}</p>
       <div class="social-links">
         <a href="https://t.me/alinamanuilova" target="_blank" rel="noopener">Telegram ↗</a>
-        <a href="https://youtube.com/@alinamanuilova?si=CtinvBpgB77mdxNF" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="${isEnglish ? "https://www.youtube.com/@yogacypruswe" : "https://youtube.com/@alinamanuilova?si=CtinvBpgB77mdxNF"}" target="_blank" rel="noopener">YouTube ↗</a>
       </div>
     </div>
   `;
