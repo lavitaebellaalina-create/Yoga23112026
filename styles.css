@@ -110,13 +110,14 @@ h1 em, h2 em { color: var(--sage); font-weight: 400; }
   text-transform: uppercase;
   letter-spacing: .14em;
   font-size: 10px;
-  font-weight: 600;
-  color: #69756d;
+  font-weight: 700;
+  color: #9a2341;
 }
 .challenge-form h2 {
   margin: 0 0 16px;
   font-size: 28px;
   line-height: 1.1;
+  color: #9a2341;
 }
 .challenge-fields {
   display: grid;
